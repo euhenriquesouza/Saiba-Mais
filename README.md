@@ -1,8 +1,8 @@
-<a href="#"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00BFFF&text=Souza%20-%20simplesokuctions&fontSize=40&fontAlignY=33&fontColor=FFFFFF"/></a>
+<a href="#"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00BFFF&text=Souza%20-%20euhenriquesouza&fontSize=40&fontAlignY=33&fontColor=FFFFFF"/></a>
 
 ---
 
-<p align="center"><strong>Souzinhaaa</strong></p>
+<p align="center"><strong>Souza</strong></p>
 
 <p align="center">
   Desenvolvedor apaixonado por tecnologia e automação.<br>
