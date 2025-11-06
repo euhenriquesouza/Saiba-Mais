@@ -1,4 +1,4 @@
-<a href="#"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00BFFF&text=Souza%20-%20fodendobrancas&fontSize=40&fontAlignY=33&fontColor=FFFFFF"/></a>
+<a href="#"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00BFFF&text=Souza%20-%20simplesokuctions&fontSize=40&fontAlignY=33&fontColor=FFFFFF"/></a>
 
 ---
 
@@ -30,21 +30,6 @@
   &nbsp;
   <a href="https://discord.gg/JzyswmCKkK" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
-</p>
-
----
-
-### 🎶 Um pouco de música enquanto codamos
-<p align="center">
-  <a href="https://open.spotify.com/track/6s1kzj4EbhFLXbuAGJbhbn?si=MY1EtfzYQw-WomT9Zbc9_A" target="_blank">
-    <img src="https://i.scdn.co/image/ab67616d0000b2739a4f59cb7d3a53926f4c73e2" width="150" style="border-radius:15px"><br>
-    <sub><b>Barbie - MC Tuto</b></sub>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://open.spotify.com/track/38cD2OYt6OLyfDbvAYhwn3?si=GCDvvVdPTKCOjMIkzM2Cjg" target="_blank">
-    <img src="https://i.scdn.co/image/ab67616d0000b2731f079b9cf737e9e7f4e2065b" width="150" style="border-radius:15px"><br>
-    <sub><b>Proposta Indecente - GUI 07</b></sub>
   </a>
 </p>
 
